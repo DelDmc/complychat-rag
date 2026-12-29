@@ -21,7 +21,7 @@ RUN apt-get update \
 
 WORKDIR /app
 
-# Requirements first, so a source-only change does not reinstall 130 packages.
+# Requirements first, so a source-only change does not reinstall 84 packages.
 COPY src/requirements.txt ./requirements.txt
 # HNSWLIB_NO_NATIVE: chroma-hnswlib otherwise compiles with -march=native, for
 # the CPU of whichever builder ran this layer. A builder with a newer CPU than
